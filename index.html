@@ -113,6 +113,34 @@ html,body { overflow-x:hidden; }
 .card.sl .notes a { color:var(--brand); font-weight:600; }
 @media (max-width:760px) { .sl-head h2 { font-size:22px; } }
 
+/* Final options section */
+.final { max-width:1400px; margin:0 auto 8px; }
+.final .sl-head { margin-top:4px; }
+.fo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.fo { background:#fff; border:1px solid var(--line); border-radius:16px; box-shadow:0 6px 24px rgba(15,40,70,.08); padding:18px 20px; position:relative; }
+.fo.top { border-top:4px solid var(--accent); }
+.fo-head { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+.fo-rank { flex:0 0 auto; width:34px; height:34px; border-radius:50%; background:var(--brand); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:16px; }
+.fo h3 { margin:0; font-size:19px; color:var(--brand); }
+.fo h3 a { color:var(--brand); text-decoration:none; border-bottom:1.5px solid rgba(15,61,94,.25); }
+.fo .city { margin-bottom:6px; }
+.fo .rent { font-size:22px; text-align:right; }
+.fo .rent .sub { text-align:right; }
+.fo dl { display:grid; grid-template-columns:130px 1fr; gap:7px 12px; margin:14px 0 0; font-size:14px; }
+.fo dt { color:var(--muted); font-weight:600; }
+.fo dd { margin:0; }
+.fo .mi { background:#f6f9fb; border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-top:12px; font-size:14px; }
+.fo .mi .tot { font-weight:700; color:var(--brand); font-size:16px; }
+.fo .mi ul { margin:6px 0 0; padding-left:18px; }
+.fo .mi li { margin:2px 0; }
+.fo .flag { background:#fdecd9; color:#8a4a06; border-radius:8px; padding:6px 10px; margin-top:8px; font-size:13px; font-weight:600; }
+.fo .pc { margin-top:12px; font-size:14px; }
+.fo .pc b.p { color:var(--yes); } .fo .pc b.c { color:var(--no); }
+.fo-left { margin-top:16px; }
+.fo-left ul { margin:6px 0 0; padding-left:18px; font-size:14px; }
+@media (max-width:900px) { .fo-grid { grid-template-columns:1fr; } }
+@media (max-width:760px) { .fo dl { grid-template-columns:1fr; gap:2px; } .fo dt { margin-top:6px; } .fo { padding:14px; } }
+
 </style>
 </head>
 <body>
@@ -124,6 +152,93 @@ html,body { overflow-x:hidden; }
 </div></header>
 
 <main class="wrap">
+<section class="final" id="final-options">
+<div class="sl-head">
+  <h2>Final options</h2>
+  <p>The good options we have toured, ranked by fit: easiest approval and utilities included first. Updated Thu Dec 10, 2026, evening. Move-in totals are only shown where the landlord or you confirmed the amounts; otherwise the known parts are listed.</p>
+</div>
+<div class="fo-grid">
+<article class="fo top">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">1</div>
+      <div><h3>432 Tarpon Ave, back unit</h3><div class="city">Sarasota (near the fairgrounds)</div><div class="badge active">Seen Dec 10 in person (per your messages)</div></div></div>
+    <div class="rent">$1,400<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Listing</dt><dd>No listing for the back unit. The <a href="https://www.craigslist.org/view/d/sarasota-1-near-fairgrounds/mWNTvzAZPEv8tTJQDgxr8S" target="_blank" rel="noopener">Craigslist post</a> is for the $2,100 front house.</dd><dt>Utilities</dt><dd><span class="pill yes">Included</span><div class="sub">The landlord told you in person that utilities are included.</div></dd><dt>Lease</dt><dd><span class="pill unk">Unknown</span></dd><dt>Pets / credit</dt><dd>Not stated for the back unit (the front-house post says dogs are OK).</dd><dt>Contact</dt><dd>Landlord, Craigslist email relay (no phone on file)</dd></dl>
+  <div class="mi"><div class="tot">Move-in: Move-in total not confirmed yet</div><ul><li>No deposit, fees or other up-front amounts are on file for the back unit.</li></ul><div class="flag">Our saved records don't log that you saw the back unit; that comes from your messages today.</div></div>
+  <div class="pc"><b class="p">Pros:</b> Cheapest option with utilities included.<br><b class="c">Cons:</b> Lease term, dogs, credit and move-in cost are all unknown.</div>
+</article>
+<article class="fo top">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">2</div>
+      <div><h3><a href="https://www.facebook.com/marketplace/item/1547990376554906/" target="_blank" rel="noopener">4550 Webber St, studio</a></h3><div class="city">Sarasota</div><div class="badge hold">Toured Nov 20. You told Robert you'll decide tomorrow.</div></div></div>
+    <div class="rent">$1,400<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Utilities</dt><dd><span class="pill yes">All included</span><div class="sub">Robert, Dec 10: "All utilities included".</div></dd><dt>Lease</dt><dd>6-month lease offered (Robert, Dec 10). If you leave early, the remaining months still have to be paid. Month-to-month after 6 months if all goes well.</dd><dt>Size</dt><dd>Small studio when you saw it. Robert has since retitled the listing "1 Bed 1 Bath - Apartment".</dd><dt>Contact</dt><dd>Robert, Facebook Marketplace</dd></dl>
+  <div class="mi"><div class="tot">Move-in: About $3,400</div><ul><li>First month $1,400 + last month $1,400 + deposit $600, per Robert's Dec 10 terms.</li><li>Robert's step to apply: fill out the rental application he sent.</li></ul></div>
+  <div class="pc"><b class="p">Pros:</b> All utilities included, lowest rent, and a 6-month term that can go month-to-month.<br><b class="c">Cons:</b> Small for two people and two dogs, and leaving before 6 months means paying the rest.</div>
+</article>
+<article class="fo">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">3</div>
+      <div><h3><a href="https://www.facebook.com/marketplace/item/1037857052706076/" target="_blank" rel="noopener">2911 Bentley St</a></h3><div class="city">Sarasota (off Tuttle Rd, south of Bahia Vista)</div><div class="badge active">Showing Dec 10 at 4:00 PM. You shortlisted it.</div></div></div>
+    <div class="rent">$1,895<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Home</dt><dd>2 bed / 1 bath house, about 1,198 sq ft</dd><dt>Utilities</dt><dd><span class="pill unk">Unknown</span><div class="sub">Not stated by Shannon or the listing.</div></dd><dt>Lease</dt><dd><span class="pill unk">Unknown</span></dd><dt>Pets / credit</dt><dd>Shannon considers well-behaved pets. <b>The landlord does not care about credit</b> (you told us after the showing).</dd><dt>Contact</dt><dd>Shannon, Facebook Marketplace (no phone on file)</dd></dl>
+  <div class="mi"><div class="tot">Move-in: $3,790</div><ul><li>First month $1,895 + last month $1,895 (per you, 4:30 PM Dec 10).</li></ul></div>
+  <div class="pc"><b class="p">Pros:</b> Easiest approval on the list (landlord doesn't care about credit), 2 bedrooms, and you shortlisted it.<br><b class="c">Cons:</b> Utilities and lease length unknown; $1,895 is near the top of your budget if utilities are extra.</div>
+</article>
+<article class="fo">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">4</div>
+      <div><h3><a href="https://www.facebook.com/marketplace/item/1030133826014170/" target="_blank" rel="noopener">1440 Everest Rd</a></h3><div class="city">Venice</div><div class="badge active">Toured Dec 9 with Michael. Your favorite.</div></div></div>
+    <div class="rent">$2,290<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Home</dt><dd>2 bed / 2 bath apartment, about 1,250 sq ft, furnished, newly renovated, screened pool and hot tub</dd><dt>Utilities</dt><dd><span class="pill yes">Included</span><div class="sub">Per the listing.</div></dd><dt>Lease</dt><dd>Seasonal through Mar 31, 2027; can be extended (terms not given).</dd><dt>Pets</dt><dd>Tagged dog friendly. Two poodles not yet confirmed in the thread.</dd><dt>Contact</dt><dd>Owner Ryan, RyanDSimms@gmail.com (your Dec 10 email; the Dec 9 email went to ryangsims@gmail.com). Shown by Michael Bennett.</dd></dl>
+  <div class="mi"><div class="tot">Move-in: Move-in total not confirmed yet</div><ul><li>Waiting on Ryan. You asked him for the total move-in cost on Dec 9 and again on Dec 10.</li><li>No deposit or fee amounts have been given.</li></ul></div>
+  <div class="pc"><b class="p">Pros:</b> Your favorite: furnished, utilities included, pool and hot tub, short seasonal term.<br><b class="c">Cons:</b> Highest rent on the list (above $2,000), farthest from Uzita, move-in total still pending.</div>
+</article>
+<article class="fo">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">5</div>
+      <div><h3><a href="https://www.zillow.com/homedetails/7455-Shepherd-St-Sarasota-FL-34243/2063655687_zpid/" target="_blank" rel="noopener">7455 Shepherd St</a></h3><div class="city">Sarasota (Whitfield)</div><div class="badge warn">Showing was 6:30 tonight, confirm. Connie sent an application at 7:46 PM.</div></div></div>
+    <div class="rent">$1,925<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Home</dt><dd>2 bed / 2 bath villa, about 1,100 sq ft, one-car garage with laundry, small fenced yard</dd><dt>Utilities</dt><dd><span class="pill yes">Included</span><div class="sub">Water, sewer, electric and garbage included (listing).</div></dd><dt>Lease</dt><dd>1-year lease (listing).</dd><dt>Pets / credit</dt><dd>Pets upon approval, weight and breed restrictions apply. Listing: credit checks of all occupants required; asking for first, security deposit and a credit check fee.</dd><dt>Insurance</dt><dd>Renters insurance required: $100,000 liability and $20,000 belongings. You and Kylie each fill out an application.</dd><dt>Contact</dt><dd>Connie Aimer, (925) 351-5088, listed by owner</dd></dl>
+  <div class="mi"><div class="tot">Move-in: $4,425 to $4,925 (estimate)</div><ul><li>Using Connie's email: first month $1,925 + deposit $2,000 + pet deposit $500 (one $500 for both dogs) = $4,425.</li><li>Using the application form: first month $1,925 + security deposit $2,500 + pet deposit $500 = $4,925.</li><li>Credit check fee amount not stated. Renters insurance is extra.</li></ul><div class="flag">Deposit conflict: Connie's email says $2,000, the LeaseRunner application says $2,500.</div><div class="flag">Not confirmed in our records that the 6:30 showing happened.</div></div>
+  <div class="pc"><b class="p">Pros:</b> Utilities including electric are included, 2 bed / 2 bath, owner cut the pet deposit to $500 total.<br><b class="c">Cons:</b> Credit checks for all occupants, 1-year lease, and the deposit amount doesn't match.</div>
+</article>
+<article class="fo">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">6</div>
+      <div><h3><a href="https://www.realtor.com/rentals/details/329-Glen-Oak-Rd_Venice_FL_34293_M69987-89250" target="_blank" rel="noopener">329 Glen Oak Rd</a></h3><div class="city">Venice</div><div class="badge active">Toured Dec 9 evening (per the table below)</div></div></div>
+    <div class="rent">$2,000<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Home</dt><dd>2 bed / 1.5 bath furnished house, about 1,096 sq ft, fenced backyard</dd><dt>Utilities</dt><dd><span class="pill part">Partial</span><div class="sub">Owner pays electric, cable and internet, per an older listing.</div></dd><dt>Lease</dt><dd>Monthly or annual, minimum 1 month (listing). You told Marina you'd rent monthly to start, then a year.</dd><dt>Pets</dt><dd>Dogs OK per listing; pet deposit amount not stated.</dd><dt>Contact</dt><dd>Marina Paige (Real Broker), 941-263-9545, homes@marinapaige.com</dd></dl>
+  <div class="mi"><div class="tot">Move-in: Move-in total not confirmed yet</div><ul><li>Listing shows a $100 application fee.</li><li>Security and pet deposit amounts not stated.</li></ul><div class="flag">No opinion from you after the Dec 9 tour is on file.</div></div>
+  <div class="pc"><b class="p">Pros:</b> Monthly lease possible, electric covered, furnished.<br><b class="c">Cons:</b> Listing details are a few months old; move-in cost unknown.</div>
+</article>
+<article class="fo">
+  <div class="fo-head">
+    <div style="display:flex;gap:12px;align-items:flex-start"><div class="fo-rank">7</div>
+      <div><h3><a href="https://www.zillow.com/homedetails/961-Highland-St-B3-Sarasota-FL-34234/466751206_zpid/" target="_blank" rel="noopener">960 Highland St (listed as 961 Highland St #B3)</a></h3><div class="city">Sarasota (The Terraces)</div><div class="badge warn">Showing set for 12:15 PM Dec 10; tour not logged in our records</div></div></div>
+    <div class="rent">$1,600<div class="sub">per month</div></div>
+  </div>
+  <dl><dt>Home</dt><dd>2 bed / 1.5 bath townhome</dd><dt>Utilities</dt><dd><span class="pill part">Partial</span><div class="sub">All utilities included except electric and internet (listing).</div></dd><dt>Lease</dt><dd>Yearly lease (listing).</dd><dt>Pets / credit</dt><dd>Pets of all sizes welcome. Agent Meredith: "He is a lenient landlord, so yes."</dd><dt>Contact</dt><dd>Meredith Van Vaals (Coldwell Banker, listing agent), 612-716-4784 direct. Property manager Chris showed it.</dd></dl>
+  <div class="mi"><div class="tot">Move-in: Move-in total not confirmed yet</div><ul><li>No deposit or fee amounts are on file.</li></ul></div>
+  <div class="pc"><b class="p">Pros:</b> Lenient landlord, $1,600, pets of all sizes welcome.<br><b class="c">Cons:</b> Electric and internet are extra, yearly lease, move-in cost unknown.</div>
+</article>
+</div>
+<div class="panel fo-left"><h2>Toured, but not on the final list</h2>
+<ul>
+<li><b>104 Pocono Trl W, Unit B, Nokomis (Terry):</b> $1,850. Toured Dec 9 (self-tour), and you said you liked it. You pay electric and wifi; the owner pays water, trash and lawn. Move-in about $2,924 if you move in Dec 14 (security $1,850 + prorated first month, last month waived). Year lease preferred. Terry wants your answer tonight or early Friday.</li>
+<li><b>2107 Phillippi St, Apt 3 (Allan):</b> rented.</li>
+<li><b>5134 Northridge Rd, Unit 203 (Salvatore):</b> tenant pays utilities, listing says no pets.</li>
+<li><b>807 67th Ave W (Don):</b> Bradenton, too far.</li>
+</ul></div>
+</section>
+
+<div class="sl-head"><h2>All places toured</h2><p>The full comparison table for every rental we visited.</p></div>
 <div class="card">
 <table>
 <colgroup><col style="width:360px"><col style="width:120px"><col style="width:170px"><col style="width:250px"><col style="width:190px"><col style="width:100px"><col style="width:150px"><col style="width:140px"><col style="width:110px"><col style="width:170px"><col style="width:250px"><col style="width:300px"></colgroup>
